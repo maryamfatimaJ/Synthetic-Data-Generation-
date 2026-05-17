@@ -570,7 +570,7 @@ def plot_correlation_heatmaps(real_df: pd.DataFrame, synth_df: pd.DataFrame):
 # =========================================================
 # STREAMLIT UI
 # =========================================================
-st.title("VAE Synthetic Data Lab")
+st.title("VAE Synthetic Data Generation")
 st.sidebar.header("Hyperparameters")
 latent_dim = st.sidebar.slider("Latent Space Size", 2, 32, 8)
 epochs = st.sidebar.number_input("Epochs", min_value=20, max_value=500, value=80)
